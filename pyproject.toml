@@ -1,0 +1,14 @@
+[tool.isort]
+profile = "black"
+
+[tool.mypy]
+python_version = "3.12"
+plugins = ["pydantic.mypy"]
+strict = true
+files = ["payments", "migrations", "tests"]
+
+[tool.pydantic-mypy]
+init_typed = true
+
+[tool.ruff]
+target-version = "py312"
